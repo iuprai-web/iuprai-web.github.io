@@ -1,3 +1,8 @@
+- year: 2026
+  winners:
+    - {name: Rudrabha Mukhopadhyay, thesis: Lip-to-Speech Synthesis, advisor: Prof. CV Jawahar, org: IIIT Hyderabad}
+    - {name: Kartik Thakral, thesis: Secure Genesis: Building Trusted Generative AI with Deepfake Defense, Privacy, Continual Learning and Unlearning, advisors: Profs. Richa Singh and Mayank Vatsa, org: IIT Jodhpur}
+    - {name: Yogesh Kumar, thesis: Where, How, and When: Query-Guided Grounding for Video Understanding, advisor: Prof. Anand Mishra, org: IIT Jodhpur}
 - year: 2025
   winners:
     - {name: Harsh Rangwani, thesis: Learning from Limited and Imperfect Data, advisor: Prof. R. Venkatesh Babu, org: IISc Bangalore}
