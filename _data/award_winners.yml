@@ -1,18 +1,51 @@
+# Doctoral Dissertation Award winners, newest year first. The home page shows the first year.
+# Keep every value inside "double quotes": titles with a colon or comma break the site otherwise.
+# Use "advisor" for one person and "advisors" for two or more.
 - year: 2026
   winners:
-    - {name: Rudrabha Mukhopadhyay, thesis: Lip-to-Speech Synthesis, advisor: Prof. CV. Jawahar and Prof. Vinay Namboodiri, org: IIIT Hyderabad}
-    - {name: Kartik Thakral, thesis: Secure Genesis: Building Trusted Generative AI with Deepfake Defense, Privacy, Continual Learning and Unlearning, advisors: Prof. Richa Singh and Prof. Mayank Vatsa, org: IIT Jodhpur}
-    - {name: Yogesh Kumar, thesis: Where, How, and When: Query-Guided Grounding for Video Understanding, advisor: Prof. Anand Mishra, org: IIT Jodhpur}
+    - name: "Rudrabha Mukhopadhyay"
+      thesis: "Lip-to-Speech Synthesis"
+      advisors: "Prof. C. V. Jawahar and Prof. Vinay Namboodiri"
+      org: "IIIT Hyderabad"
+    - name: "Kartik Thakral"
+      thesis: "Secure Genesis: Building Trusted Generative AI with Deepfake Defense, Privacy, Continual Learning and Unlearning"
+      advisors: "Prof. Richa Singh and Prof. Mayank Vatsa"
+      org: "IIT Jodhpur"
+    - name: "Yogesh Kumar"
+      thesis: "Where, How, and When: Query-Guided Grounding for Video Understanding"
+      advisor: "Prof. Anand Mishra"
+      org: "IIT Jodhpur"
 - year: 2025
   winners:
-    - {name: Harsh Rangwani, thesis: Learning from Limited and Imperfect Data, advisor: Prof. R. Venkatesh Babu, org: IISc Bangalore}
-    - {name: Lalit Manam, thesis: Global Methods for Camera Motion Estimation, advisor: Prof. Venu Madhav Govindu, org: IISc Bangalore}
+    - name: "Harsh Rangwani"
+      thesis: "Learning from Limited and Imperfect Data"
+      advisor: "Prof. R. Venkatesh Babu"
+      org: "IISc Bangalore"
+    - name: "Lalit Manam"
+      thesis: "Global Methods for Camera Motion Estimation"
+      advisor: "Prof. Venu Madhav Govindu"
+      org: "IISc Bangalore"
 - year: 2024
   winners:
-    - {name: Sravanti Addepalli, thesis: Efficient and Effective Algorithms for Improving the Robustness of Deep Neural Networks, advisor: Prof. R. Venkatesh Babu, org: IISc Bangalore}
-    - {name: Salman Siddique Khan, thesis: "Learning-based Scene Reconstruction, Design and Inference in Lensless Imaging", advisor: Prof. Kaushik Mitra, org: IIT Madras}
+    - name: "Sravanti Addepalli"
+      thesis: "Efficient and Effective Algorithms for Improving the Robustness of Deep Neural Networks"
+      advisor: "Prof. R. Venkatesh Babu"
+      org: "IISc Bangalore"
+    - name: "Salman Siddique Khan"
+      thesis: "Learning-based Scene Reconstruction, Design and Inference in Lensless Imaging"
+      advisor: "Prof. Kaushik Mitra"
+      org: "IIT Madras"
 - year: 2023
   winners:
-    - {name: Joseph K J, thesis: Towards and Beyond Continually Learning Neural Networks, advisor: Prof. Vineeth N Balasubramanian, org: IIT Hyderabad}
-    - {name: Siddharth Asokan, thesis: On the Optimality of Generative Adversarial Networks — A Variational Perspective, advisor: Prof. Chandra Sekhar Seelamantula, org: IISc Bangalore}
-    - {name: Jogendra Nath Kundu, thesis: Self-Supervised Domain Adaptation Frameworks for Computer Vision Tasks, advisor: Prof. R. Venkatesh Babu, org: IISc Bangalore}
+    - name: "Joseph K J"
+      thesis: "Towards and Beyond Continually Learning Neural Networks"
+      advisor: "Prof. Vineeth N Balasubramanian"
+      org: "IIT Hyderabad"
+    - name: "Siddharth Asokan"
+      thesis: "On the Optimality of Generative Adversarial Networks — A Variational Perspective"
+      advisor: "Prof. Chandra Sekhar Seelamantula"
+      org: "IISc Bangalore"
+    - name: "Jogendra Nath Kundu"
+      thesis: "Self-Supervised Domain Adaptation Frameworks for Computer Vision Tasks"
+      advisor: "Prof. R. Venkatesh Babu"
+      org: "IISc Bangalore"
