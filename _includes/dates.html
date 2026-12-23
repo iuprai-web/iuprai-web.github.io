@@ -1,0 +1,2 @@
+{%- assign a = include.e.start | date: "%-d %B %Y" -%}{%- assign am = include.e.start | date: "%m%Y" -%}{%- assign bm = include.e.end | date: "%m%Y" -%}
+{%- if am == bm -%}{{ include.e.start | date: "%-d" }}–{{ include.e.end | date: "%-d %B %Y" }}{%- else -%}{{ a }} – {{ include.e.end | date: "%-d %B %Y" }}{%- endif -%}

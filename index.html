@@ -1,0 +1,51 @@
+---
+layout: default
+title: IUPRAI
+hero: true
+---
+{% assign now = site.time | date: "%Y-%m-%d" %}
+<section class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <h1>Indian Unit for Pattern Recognition and Artificial Intelligence</h1>
+      <p>The home of India’s pattern recognition, computer vision and AI research community, and the Indian affiliate of the International Association for Pattern Recognition since 1982.</p>
+      <p class="actions"><a class="button light" href="{{ '/membership_form.html' | relative_url }}">Become a member</a> <a class="plain" href="{{ '/events.html' | relative_url }}">See our conferences</a></p>
+    </div>
+    <img src="{{ '/assets/img/logo-white.png' | relative_url }}" alt="IUPRAI emblem" width="825" height="600">
+  </div>
+</section>
+
+<section class="wrap band">
+  <h2>Conferences</h2>
+  <div class="events">
+  {% assign shown = 0 %}{% for e in site.data.events %}{% assign end = e.end | date: "%Y-%m-%d" %}{% if end >= now %}{% include event-current.html e=e %}{% assign shown = shown | plus: 1 %}{% endif %}{% endfor %}
+  {% for e in site.data.events %}{% assign end = e.end | date: "%Y-%m-%d" %}{% if end < now and shown < 3 %}{% include event-current.html e=e %}{% assign shown = shown | plus: 1 %}{% endif %}{% endfor %}
+  </div>
+  <p><a href="{{ '/events.html' | relative_url }}">All events</a></p>
+</section>
+
+<section class="wrap split">
+  <div>
+    <h2>About IUPRAI</h2>
+    <p>IUPRAI brings together researchers who develop algorithms and systems for pattern recognition, artificial intelligence, image processing, soft computing, knowledge-based computing, graphics and vision. The community publishes widely in international journals and conferences.</p>
+    <p>IUPRAI was formally affiliated to IAPR during the 1982 International Conference on Advances in Pattern Recognition and Digital Techniques (ICAPRDT), in the presence of Prof. King-Sun Fu, former president of IAPR, Prof. Azriel Rosenfeld, then president, and Dr. Pierre Devijver, then secretary.</p>
+    <p>It represents India’s pattern recognition and AI community internationally, and organizes conferences, workshops and summer and winter schools that support young researchers. Its premier conferences are ICVGIP, NCVPRIPG and PReMI.</p>
+  </div>
+  <img src="{{ '/assets/img/gallery/icvgip-8.jpg' | relative_url }}" alt="An attendee asks a question from the audience at ICVGIP" width="1200" height="800" loading="lazy">
+</section>
+
+<section class="wrap split">
+  <div>
+    <h2>Membership</h2>
+    <p>Individual membership is open to people of Indian origin who support IUPRAI’s objectives and meet the qualifications in the <a href="{{ '/constitution.html' | relative_url }}">by-laws</a>. Membership for organizations is being finalized.</p>
+    <p><a class="button" href="{{ '/membership_form.html' | relative_url }}">How to join</a></p>
+  </div>
+  {% include fees.html %}
+</section>
+
+{% assign latest = site.data.award_winners | first %}
+<section class="wrap band">
+  <h2>Doctoral Dissertation Award, {{ latest.year }}</h2>
+  {% include winners.html w=latest.winners %}
+  <p><a href="{{ '/dissertation.html' | relative_url }}">About the award and past winners</a></p>
+</section>

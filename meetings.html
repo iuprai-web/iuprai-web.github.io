@@ -1,0 +1,8 @@
+---
+layout: default
+title: Meeting minutes
+description: Minutes of past IUPRAI meetings.
+---
+<table><thead><tr><th scope="col">Date</th><th scope="col">Place</th></tr></thead><tbody>
+{% for m in site.data.meetings %}{% assign d = m.date | date: "%-d %B %Y" %}<tr><td>{% if m.file %}<a href="{{ '/assets/docs/' | append: m.file | relative_url }}">{{ d }}</a>{% else %}{% include link.html url=m.link text=d %}{% endif %}</td><td>{{ m.place | escape }}</td></tr>
+{% endfor %}</tbody></table>

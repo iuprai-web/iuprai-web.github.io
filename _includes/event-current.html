@@ -1,0 +1,8 @@
+<article class="event" data-start="{{ include.e.start | date: '%Y-%m-%d' }}" data-end="{{ include.e.end | date: '%Y-%m-%d' }}">
+  <p class="event-date">{% include dates.html e=include.e %} <span class="badge" hidden></span></p>
+  <h3>{% include link.html url=include.e.link text=include.e.name %}</h3>
+  {% if include.e.title %}<p>{{ include.e.title | escape }}</p>{% endif %}
+  <p>{{ include.e.place | escape }}</p>
+  {% if include.e.about %}<p class="quiet">{{ include.e.about | escape }}</p>{% endif %}
+  {% assign r = include.e.register | default: "" | slice: 0, 8 %}{% if r == "https://" %}<p><a class="button" data-register href="{{ include.e.register | escape }}" target="_blank" rel="noopener noreferrer">Register</a></p>{% endif %}
+</article>

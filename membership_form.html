@@ -1,0 +1,21 @@
+---
+layout: default
+title: Join IUPRAI
+description: Membership fees, payment details and application form for IUPRAI.
+lead: Individual membership is open to people of Indian origin who support IUPRAI’s objectives and meet the qualifications in the by-laws.
+---
+{% include fees.html %}
+<h2>1. Pay the fee</h2>
+<p>Pay by bank transfer (NEFT) and note the UTR number of the transaction.</p>
+<dl class="bank"><dt>Account name</dt><dd>IUPRAI</dd><dt>Account number</dt><dd>20571501756</dd><dt>Bank</dt><dd>Indian Bank, Baranagar Dunlop Bridge branch</dd><dt>IFSC</dt><dd>IDIB000D682</dd></dl>
+<p class="note">IUPRAI will never email you a different bank account. If you receive such a message, check with the Treasurer before paying. This website never asks for card details or passwords.</p>
+<h2>2. Send your application</h2>
+{% assign f = site.membership_form_url | default: "" %}{% assign ok = f | slice: 0, 8 %}{% if ok == "https://" %}
+<p><a class="button" href="{{ f | escape }}" target="_blank" rel="noopener noreferrer">Open the application form</a></p>
+<p>The form opens on Google Forms. You can also use the printable form (<a href="{{ '/assets/docs/IUPRAI-MembershipForm.pdf' | relative_url }}">PDF</a>, <a href="{{ '/assets/docs/iuprai-membershipform.docx' | relative_url }}">Word</a>) and email it with your transfer receipt to <a href="mailto:ppmohanta@isical.ac.in">ppmohanta@isical.ac.in</a>.</p>
+{% else %}
+<p>Download the form, fill it in, and email it with your transfer receipt to <a href="mailto:ppmohanta@isical.ac.in">ppmohanta@isical.ac.in</a>.</p>
+<p><a class="button" href="{{ '/assets/docs/IUPRAI-MembershipForm.pdf' | relative_url }}">Download PDF</a> <a class="button quiet-button" href="{{ '/assets/docs/iuprai-membershipform.docx' | relative_url }}">Download Word file</a></p>
+{% endif %}
+<h2>3. Wait for confirmation</h2>
+<p>The membership committee reviews each application. Once accepted, you receive a membership number and your name is added to the <a href="{{ '/life_members.html' | relative_url }}">members list</a>.</p>

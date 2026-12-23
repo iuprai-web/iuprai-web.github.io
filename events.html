@@ -1,0 +1,24 @@
+---
+layout: default
+title: Events
+description: Conferences, workshops and schools organized under or in association with IUPRAI.
+lead: ICVGIP, NCVPRIPG and PReMI are organized by academic and research institutions under the guidance of IUPRAI.
+---
+{% assign now = site.time | date: "%Y-%m-%d" %}
+<h2>Current and upcoming</h2>
+<div class="events">
+{% assign n = 0 %}{% for e in site.data.events reversed %}{% assign end = e.end | date: "%Y-%m-%d" %}{% if end >= now %}{% include event-current.html e=e %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+</div>
+{% if n == 0 %}<p>The next events will be announced here.</p>{% endif %}
+<h2>Past events</h2>
+<table><thead><tr><th scope="col">Event</th><th scope="col">Dates</th><th scope="col">Place</th></tr></thead><tbody>
+{% for e in site.data.events %}{% assign end = e.end | date: "%Y-%m-%d" %}{% if end < now %}<tr><td>{% include link.html url=e.link text=e.name %}</td><td>{% include dates.html e=e %}</td><td>{{ e.place | escape }}</td></tr>
+{% endif %}{% endfor %}</tbody></table>
+<p>Planning an event? Read the <a href="{{ '/ts-guidelines.html' | relative_url }}">guidelines for technical co-sponsorship</a>.</p>
+<h2>From past conferences</h2>
+<div class="photos">
+<img src="{{ '/assets/img/gallery/icvgip-1.jpg' | relative_url }}" alt="A speaker addresses a full classroom" width="1200" height="804" loading="lazy">
+<img src="{{ '/assets/img/gallery/icvgip-4.jpg' | relative_url }}" alt="Attendees talking between sessions" width="1200" height="800" loading="lazy">
+<img src="{{ '/assets/img/gallery/icvgip-3.jpg' | relative_url }}" alt="An attendee asks a question during a session" width="1200" height="800" loading="lazy">
+<img src="{{ '/assets/img/gallery/icvgip-6.jpg' | relative_url }}" alt="A group in discussion during a break" width="1200" height="800" loading="lazy">
+</div>

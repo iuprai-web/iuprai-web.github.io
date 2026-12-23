@@ -1,0 +1,20 @@
+# ---------------------------------------------------------------
+# IUPRAI website settings. This is the only settings file.
+# ---------------------------------------------------------------
+title: IUPRAI
+full_name: Indian Unit for Pattern Recognition and Artificial Intelligence
+description: IUPRAI is the Indian affiliate of the International Association for Pattern Recognition (IAPR), representing the country's pattern recognition, computer vision and AI research community since 1982.
+url: "https://iuprai.org"
+baseurl: ""
+email: iuprai@iiit.ac.in
+timezone: Asia/Kolkata
+
+# Google Form for membership applications (see README, "Forms").
+# While this is empty, the Join page offers the downloadable form instead.
+membership_form_url: ""
+
+# Published CSV link of the PUBLIC members sheet (see README, "Weekly membership update").
+# While this is empty, the list comes from _data/members.csv.
+members_sheet_csv: ""
+
+exclude: [README.md, tools, Gemfile, Gemfile.lock, vendor]

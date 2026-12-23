@@ -1,0 +1,12 @@
+---
+layout: default
+title: Committee
+description: Managing, steering and monitoring committees of IUPRAI.
+lead: The managing committee has served since December 2024. Its term is four years.
+---
+<h2>Managing committee</h2>
+<ul class="people">{% for p in site.data.committee.managing %}{% include person.html p=p %}{% endfor %}</ul>
+<h2>Steering committee</h2>
+<ul class="people">{% for p in site.data.committee.steering %}{% include person.html p=p %}{% endfor %}</ul>
+<h2>Monitoring committee</h2>
+<ul>{% for p in site.data.committee.monitoring %}<li>{{ p.name | escape }}, {{ p.org | escape }}</li>{% endfor %}</ul>

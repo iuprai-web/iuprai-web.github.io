@@ -1,0 +1,8 @@
+---
+layout: default
+title: Newsletters
+description: Newsletters of the International Association for Pattern Recognition.
+---
+<p>IAPR publishes a regular newsletter. Recent and archived issues are on the <a href="https://iapr.org/publications/" target="_blank" rel="noopener noreferrer">IAPR publications page</a>.</p>
+<h2>Selected issues</h2>
+<ul class="cols">{% for n in site.data.newsletters %}<li>{% include link.html url=n.link text=n.title %}</li>{% endfor %}</ul>

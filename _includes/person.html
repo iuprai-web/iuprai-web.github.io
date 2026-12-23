@@ -1,0 +1,4 @@
+<li class="person">
+  <img src="{{ '/assets/img/team/' | append: include.p.photo | relative_url }}" alt="" width="112" height="112" loading="lazy">
+  <div><strong>{{ include.p.name | escape }}</strong>{% if include.p.role %}<span class="role">{{ include.p.role | escape }}</span>{% endif %}<span>{{ include.p.org | escape }}</span></div>
+</li>

@@ -1,0 +1,10 @@
+---
+layout: default
+title: Members
+description: Searchable list of IUPRAI members.
+---
+<div class="find" hidden><label for="q">Search by name or number</label><input id="q" type="search" autocomplete="off" maxlength="80"><p id="count" role="status"></p></div>
+<table id="members" data-sheet="{{ site.members_sheet_csv | escape }}"><thead><tr><th scope="col">Number</th><th scope="col">Name</th><th scope="col">Type</th></tr></thead><tbody>
+{% for m in site.data.members %}<tr><td>{{ m.number | escape }}</td><td>{% include link.html url=m.homepage text=m.name %}{% if m.affiliation and m.affiliation != "" %}<span class="aff">{{ m.affiliation | escape }}</span>{% endif %}</td><td>{{ m.type | escape }}</td></tr>
+{% endfor %}</tbody></table>
+<p class="quiet">To correct or remove your entry, write to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>

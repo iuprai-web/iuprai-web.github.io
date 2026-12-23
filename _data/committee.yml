@@ -1,0 +1,34 @@
+# Photos live in assets/img/team (square, about 226 x 226 pixels).
+managing:
+  - {name: Dipti Prasad Mukherjee, org: ISI Kolkata, role: President, photo: mukherjee.jpg}
+  - {name: P. K. Biswas, org: IIT Kharagpur, role: Immediate Past President, photo: biswas.jpg}
+  - {name: B. L. Deekshatulu, org: IDRBT, role: Emeritus President, photo: deekshatulu.jpg}
+  - {name: Venkatesh Babu, org: IISc, role: Vice-President, photo: babu.jpg}
+  - {name: Sumantra Dutta Roy, org: IIT Delhi, role: Vice-President, photo: dutta-roy.jpg}
+  - {name: A. N. Rajagopalan, org: IIT Madras, role: Vice-President, photo: rajagopalan.jpg}
+  - {name: Uma Mudenagudi, org: KLE Technological University, role: Vice-President, photo: mudenagudi.jpg}
+  - {name: Indu S., org: Delhi Technological University, role: Secretary, photo: indu.jpg}
+  - {name: Anoop Namboodiri, org: IIIT Hyderabad, role: Joint Secretary, photo: namboodiri.jpg}
+  - {name: Prithwijit Guha, org: IIT Guwahati, role: Joint Secretary, photo: guha.jpg}
+  - {name: Partha Pratim Mohanta, org: ISI Kolkata, role: Treasurer, photo: mohanta.jpg}
+  - {name: Ayesha Choudhary, org: JNU Delhi, role: Associate Treasurer, photo: choudhary.jpg}
+steering:
+  - {name: Dipti Prasad Mukherjee, org: ISI Kolkata, photo: mukherjee.jpg}
+  - {name: P. K. Biswas, org: IIT Kharagpur, photo: biswas.jpg}
+  - {name: Amit Sethi, org: IIT Bombay, photo: sethi.jpg}
+  - {name: Bhabatosh Chanda, org: ISI Kolkata, photo: chanda.jpg}
+  - {name: Chetan Arora, org: IIT Delhi, photo: arora.jpg}
+  - {name: C. V. Jawahar, org: IIIT Hyderabad, photo: jawahar.jpg}
+  - {name: Indu S., org: Delhi Technological University, photo: indu.jpg}
+  - {name: Partha Pratim Mohanta, org: ISI Kolkata, photo: mohanta.jpg}
+  - {name: Uma Mudenagudi, org: KLE Technological University, photo: mudenagudi.jpg}
+  - {name: Umapada Pal, org: ISI Kolkata, photo: pal.jpg}
+  - {name: Santanu Chaudhury, org: IIT Delhi, photo: chaudhury.jpg}
+  - {name: Shanmuganathan Raman, org: IIT Gandhinagar, photo: raman.jpg}
+  - {name: Soma Biswas, org: IISc, photo: soma-biswas.jpg}
+monitoring:
+  - {name: Shanmuganathan Raman, org: IIT Gandhinagar}
+  - {name: B. Sathyabama, org: TCE}
+  - {name: Richa Singh, org: IIT Jodhpur}
+  - {name: Soma Biswas, org: IISc}
+  - {name: Hemant Patil, org: DA-IICT}

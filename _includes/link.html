@@ -1,0 +1,2 @@
+{%- assign u = include.url | default: "" | strip -%}{%- assign p8 = u | slice: 0, 8 -%}{%- assign p7 = u | slice: 0, 7 -%}
+{%- if p8 == "https://" or p7 == "http://" -%}<a href="{{ u | escape }}" target="_blank" rel="noopener noreferrer nofollow">{{ include.text | escape }}</a>{%- else -%}{{ include.text | escape }}{%- endif -%}

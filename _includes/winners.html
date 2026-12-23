@@ -1,0 +1,1 @@
+<ul class="winners">{% for x in include.w %}<li><strong>{{ x.name | escape }}</strong><cite>{{ x.thesis | escape }}</cite><span>Advisor: {{ x.advisor | escape }}, {{ x.org | escape }}</span></li>{% endfor %}</ul>
